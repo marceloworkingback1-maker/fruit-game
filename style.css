@@ -1,0 +1,28 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background-color: #f0f8ff;
+}
+.game-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 30px;
+}
+.images img {
+  width: 100px;
+  margin: 10px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+}
+.words .word {
+  background-color: #fff;
+  border: 2px dashed #aaa;
+  padding: 10px;
+  margin: 10px;
+  width: 120px;
+  cursor: pointer;
+}
+.words .word.correct {
+  background-color: #c8f7c5;
+}
